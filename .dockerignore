@@ -1,0 +1,30 @@
+# Python cache and bytecode files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Git metadata
+.git/
+.gitignore
+
+# Environment variables and secrets
+.env
+
+# Project documentation and legal files
+LICENSE
+README.md
+
+# Packaging and build artifacts
+build/
+dist/
+*.egg-info/
+
+# Operating system clutter
+.DS_Store
+Thumbs.db
